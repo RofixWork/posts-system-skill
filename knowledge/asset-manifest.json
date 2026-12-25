@@ -1,0 +1,61 @@
+{
+  "version": "1.0.0",
+  "brand_assets": [
+    {
+      "file": "references/brand-assets/crogen-full-logo.png",
+      "role": "Official full CROGEN logo (symbol and wordmark)",
+      "format": "PNG",
+      "width": 2618,
+      "height": 600,
+      "transparent": true,
+      "usage": "Use unchanged; preserve aspect ratio and clear space."
+    },
+    {
+      "file": "references/brand-assets/crogen-logomark.webp",
+      "role": "Official CROGEN logomark (symbol only)",
+      "format": "WEBP",
+      "width": 1024,
+      "height": 1024,
+      "transparent": true,
+      "usage": "Use unchanged; preserve aspect ratio and clear space."
+    },
+    {
+      "file": "references/brand-assets/crogen-mascot-character-sheet.webp",
+      "role": "Official mascot character sheet and identity reference",
+      "format": "WEBP",
+      "width": 2048,
+      "height": 1152,
+      "transparent": false,
+      "usage": "Identity reference only; never paste the full sheet into a post. Use an approved isolated cutout or a faithful single-character render in an established pose."
+    }
+  ],
+  "official_palette": {
+    "background": "#F1ECFE",
+    "secondary_background": "#EBE1FF",
+    "primary_accent": "#7B3AED",
+    "secondary_accent": "#9F89C9",
+    "cards": "#FDFAFF",
+    "text": "#18152D",
+    "secondary_text": "#858092"
+  },
+  "approved_gradient": {
+    "start": "#7B3AED",
+    "end": "#A855F7",
+    "usage": "Subtle decorative shapes and highlights only; never place text directly on a gradient."
+  },
+  "approved_fonts": [
+    "Manrope",
+    "Inter"
+  ],
+  "reference_collection": {
+    "path": "references/linkedin-design-references/",
+    "image_count": 30,
+    "index": "references/linkedin-design-references/reference-index.md",
+    "analysis": "references/reference-analysis/reference-catalog.md",
+    "category_source": "Preserved prior analysis; no new visual audit performed.",
+    "unrecorded_category_ids": [
+      "21",
+      "23"
+    ]
+  }
+}

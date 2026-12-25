@@ -1,0 +1,30 @@
+[
+  {
+    "path": "references/brand-assets/crogen-full-logo.png",
+    "format": "PNG",
+    "width": 2618,
+    "height": 600,
+    "mode": "RGBA",
+    "transparent": true,
+    "bytes": 210334
+  },
+  {
+    "path": "references/brand-assets/crogen-logomark.webp",
+    "format": "WEBP",
+    "width": 1024,
+    "height": 1024,
+    "mode": "RGBA",
+    "transparent": true,
+    "bytes": 108342
+  },
+  {
+    "path": "references/brand-assets/crogen-mascot-character-sheet.webp",
+    "format": "WEBP",
+    "width": 2048,
+    "height": 1152,
+    "mode": "RGB",
+    "transparent": false,
+    "bytes": 111736,
+    "usage_note": "Opaque identity reference sheet with multiple views, labels, and swatches; not a transparent production cutout."
+  }
+]

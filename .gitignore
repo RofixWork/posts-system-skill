@@ -1,0 +1,18 @@
+# OS files
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+desktop.ini
+
+# Editors and local tooling
+.idea/
+.vscode/
+*.swp
+*~
+__pycache__/
+*.pyc
+
+# Local environment
+.env
+.env.*
